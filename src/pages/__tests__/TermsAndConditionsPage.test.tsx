@@ -13,20 +13,20 @@ afterEach(() => {
 
 test('renders the OneTrust notice container using the noticeId returned by the hook', () => {
   (useOneTrustNotice as Mock).mockReturnValue({
-    noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+    noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
     isBackstage: false,
   });
 
   render(<TermsAndConditionsPage />);
 
   expect(
-    document.getElementById('otnotice-52b77b13-7b3d-4c3d-9129-23e1a6af7e8e')
+    document.getElementById('otnotice-6f92cced-3bd1-4859-9295-baecfc74c64a')
   ).toBeInTheDocument();
 });
 
 test('does not render the language dropdown when reached outside a backstage context', () => {
   (useOneTrustNotice as Mock).mockReturnValue({
-    noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+    noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
     isBackstage: false,
   });
 
@@ -37,7 +37,7 @@ test('does not render the language dropdown when reached outside a backstage con
 
 test('renders the language dropdown when reached from a backstage context', () => {
   (useOneTrustNotice as Mock).mockReturnValue({
-    noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+    noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
     isBackstage: true,
   });
 
@@ -50,7 +50,7 @@ test('renders the language dropdown when reached from a backstage context', () =
 
 test('passes the normal and backstage configs to the hook', () => {
   (useOneTrustNotice as Mock).mockReturnValue({
-    noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+    noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
     isBackstage: false,
   });
 
@@ -59,9 +59,9 @@ test('passes the normal and backstage configs to the hook', () => {
   expect(useOneTrustNotice).toHaveBeenCalledWith(
     expect.anything(),
     expect.objectContaining({
-      noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+      noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
       jsonUrl:
-        'https://privacyportalde-cdn.onetrust.com/storage-container/77f17844-04c3-4969-a11d-462ee77acbe1/privacy-notices/52b77b13-7b3d-4c3d-9129-23e1a6af7e8e/published/privacynotice.json',
+        'https://privacyportalde-cdn.onetrust.com/storage-container/77f17844-04c3-4969-a11d-462ee77acbe1/privacy-notices/6f92cced-3bd1-4859-9295-baecfc74c64a/published/privacynotice.json',
     }),
     expect.objectContaining({ noticeId: 'f2ca8812-959e-48e9-8eed-61a72d131052' })
   );
