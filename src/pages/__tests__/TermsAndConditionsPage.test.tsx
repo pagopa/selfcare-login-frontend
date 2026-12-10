@@ -58,7 +58,11 @@ test('passes the normal and backstage configs to the hook', () => {
 
   expect(useOneTrustNotice).toHaveBeenCalledWith(
     expect.anything(),
-    expect.objectContaining({ noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a' }),
+    expect.objectContaining({
+      noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
+      jsonUrl:
+        'https://privacyportalde-cdn.onetrust.com/storage-container/77f17844-04c3-4969-a11d-462ee77acbe1/privacy-notices/6f92cced-3bd1-4859-9295-baecfc74c64a/published/privacynotice.json',
+    }),
     expect.objectContaining({ noticeId: 'f2ca8812-959e-48e9-8eed-61a72d131052' })
   );
 });
