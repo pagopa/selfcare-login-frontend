@@ -5,11 +5,11 @@ import { useRef } from 'react';
 import { OneTrustNoticeConfig, useOneTrustNotice } from '../hooks/useOneTrustNotice';
 
 const normalConfig: OneTrustNoticeConfig = {
-  noticeId: '52b77b13-7b3d-4c3d-9129-23e1a6af7e8e',
+  noticeId: '6f92cced-3bd1-4859-9295-baecfc74c64a',
   settings:
     'eyJjYWxsYmFja1VybCI6Imh0dHBzOi8vcHJpdmFjeXBvcnRhbC1kZS5vbmV0cnVzdC5jb20vcmVxdWVzdC92MS9wcml2YWN5Tm90aWNlcy9zdGF0cy92aWV3cyIsImNvbnRlbnRBcGlVcmwiOiJodHRwczovL3ByaXZhY3lwb3J0YWwtZGUub25ldHJ1c3QuY29tL3JlcXVlc3QvdjEvZW50ZXJwcmlzZXBvbGljeS9kaWdpdGFscG9saWN5L2NvbnRlbnQiLCJtZXRhZGF0YUFwaVVybCI6Imh0dHBzOi8vcHJpdmFjeXBvcnRhbC1kZS5vbmV0cnVzdC5jb20vcmVxdWVzdC92MS9lbnRlcnByaXNlcG9saWN5L2RpZ2l0YWxwb2xpY3kvbWV0YS1kYXRhIn0=',
   jsonUrl:
-    'https://privacyportalde-cdn.onetrust.com/storage-container/77f17844-04c3-4969-a11d-462ee77acbe1/privacy-notices/52b77b13-7b3d-4c3d-9129-23e1a6af7e8e/published/privacynotice.json',
+    'https://privacyportalde-cdn.onetrust.com/storage-container/77f17844-04c3-4969-a11d-462ee77acbe1/privacy-notices/6f92cced-3bd1-4859-9295-baecfc74c64a/published/privacynotice.json',
 };
 
 /** OneTrust notice used when the page is reached from a Backstage/PagoPA context
