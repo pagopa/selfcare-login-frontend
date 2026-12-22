@@ -57,12 +57,6 @@ const IDPS: { identityProviders: Array<IdentityProvider>; richiediSpid: string }
       imageUrl: 'https://assets.cdn.io.italia.it/spid/idps/spid-idp-lepidaid.png',
     },
     {
-      identifier: 'TeamSystem',
-      entityId: 'teamsystemid',
-      name: 'TeamSystem',
-      imageUrl: 'https://assets.cdn.io.italia.it/spid/idps/spid-idp-teamsystemid.png',
-    },
-    {
       identifier: 'EtnaHitech',
       entityId: 'ehtid',
       name: 'Etna Hitech S.C.p.A.',
@@ -91,12 +85,12 @@ if (ENV.SPID_TEST_ENV_ENABLED) {
     entityId: 'xx_testenv2',
     name: 'test',
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Test-Logo.svg',
-  }, 
-  {
-    identifier: 'validator',
-    entityId: 'xx_validator',
-    name: 'validator',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/df/Validator-Test.png',
-  });
+  },
+    {
+      identifier: 'validator',
+      entityId: 'xx_validator',
+      name: 'validator',
+      imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/df/Validator-Test.png',
+    });
 }
 export { IDPS };
